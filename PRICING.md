@@ -39,9 +39,12 @@ Pro includes:
 
 ## How to buy
 
-The buy link is added by the owner. Until then, email the owner
-at the address on the GitHub profile to buy a license key. A key
-is tied to an email and an expiry date. Activate it with:
+- Single developer, $49 CAD one time: [Buy uivars Pro](https://buy.stripe.com/9B6aEW59X2o63PN6kRcbC00)
+- Team, $99 CAD per year: [Buy uivars Pro for your team](https://buy.stripe.com/5kQ5kC31P1k2bif8sZcbC01)
+
+Checkout is by Stripe, in CAD, no tax is added. After you pay,
+the owner sends your license key by email. A key is tied to an
+email and an expiry date. Activate it with:
 
 `uivars-pro license activate <key>`
 

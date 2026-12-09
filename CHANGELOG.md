@@ -1,3 +1,7 @@
+## 0.1.4 - 2026-12-09
+
+- Live Stripe buy links in PRICING.md: CAD $49 one time for a single developer, CAD $99 per year for a team. No code changes.
+
 ## 0.1.3 - 2026-12-09
 
 - Pro docs and stub only: PRICING.md and PRO.md, a short Pro section in the README, docs, and llms.txt, a `uivars pro` stub command, a Pro footer in --help, and one short Pro hint line after successful free commands. No free code changes except the pro stub and hint.
