@@ -11,7 +11,12 @@ import { exportToFigma, importFromFigma } from "../src/figma.js";
 import { loadTokens } from "../src/resolve.js";
 import { seedTokens } from "../src/seed.js";
 
-const VERSION = "0.1.0";
+let VERSION = "0.1.0";
+try {
+  VERSION = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")).version;
+} catch {
+  // Keep the fallback above if package.json cannot be read.
+}
 
 const HELP = `uivars ${VERSION}
 UI design tokens in one command. No config, no Figma Enterprise, no drift.

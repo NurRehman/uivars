@@ -1,3 +1,7 @@
+## 0.1.2 - 2026-12-09
+
+- Fix `--version` to read the version from package.json, so it no longer reports a stale 0.1.0 after a bump.
+
 ## 0.1.1 - 2026-12-09
 
 - Marketing and search update. Expanded npm keywords to 20 terms, search friendly README, landing page in docs, llms.txt, and launch posts. No code changes.
