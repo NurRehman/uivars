@@ -67,6 +67,19 @@ Ranked by how often they appear across the sources above:
 - Backlight: real multi-platform build and visual review. Take the build breadth. The lesson from its shutdown is to keep the source in git, not in the tool.
 - DeveloperUX.com: none, it is a blog. The lesson is that writing about tokens is not shipping tokens.
 
+## Search terms devs use
+
+These are the exact queries the README FAQ answers, drawn from the findings above, not from a keyword tool. Devs search for a job to be done, not for a brand name.
+
+- design tokens for Tailwind v4
+- how to sync Figma Variables to code without Enterprise
+- how to check design token drift in CI
+- how to do dark mode with CSS variables
+- DTCG tokens to Swift and Kotlin
+- UI design tokens, design system tokens, ui tokens
+
+The pattern is consistent: a dev names the platform, Tailwind v4, Figma, Swift, Kotlin, or the problem, drift, dark mode, sync, and asks how. The docs answer the how in one paragraph, with a command.
+
 ## Features deliberately left out
 
 - A hosted dashboard. See finding 2. The repo is the dashboard.

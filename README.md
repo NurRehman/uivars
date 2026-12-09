@@ -1,6 +1,10 @@
-# uivars
+# uivars - UI design tokens for UI and UX devs
 
-UI design tokens in one command. No config, no Figma Enterprise, no drift.
+[![npm version](https://img.shields.io/npm/v/uivars.svg)](https://www.npmjs.com/package/uivars)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/NurRehman/uivars/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/NurRehman/uivars.svg)](https://github.com/NurRehman/uivars)
+
+What is uivars? It is a small command line tool that turns one `tokens.json` file into the design tokens your whole product uses: CSS variables, Tailwind v4 themes, TypeScript, Swift, Kotlin, Android XML, and Figma Variables. No config file, no account, no Figma Enterprise plan, no drift.
 
 For UI and UX devs building design systems. One `tokens.json` becomes the CSS variables, themes, and platform files your whole team uses, so Figma and code stop drifting apart.
 
@@ -73,6 +77,8 @@ npm install uivars
 ```
 
 Requires Node 18 or newer. Zero dependencies.
+
+Install it from npm with `npm install uivars`. The package page is https://www.npmjs.com/package/uivars.
 
 ## Quick start
 
@@ -199,6 +205,16 @@ const report = doctor(doc, "src");
 **What does the doctor do about false positives?** It reports, it never rewrites. If a hardcoded value is deliberate, say so in a comment and fix the report by using the token, or accept the score hit. A score is a signal, not a gate you must game.
 
 **Is there a hosted dashboard?** No, and that is the point. The repo is the dashboard. `uivars doctor` is the check. Hosted token SaaS has shut down twice in two years.
+
+**Design tokens for Tailwind v4, how do I set them up?** Put your tokens in `tokens.json`, run `uivars build`, and use the `tailwind-v4.css` output. It wires your semantic tokens into Tailwind v4 `@theme inline`, so `bg-accent` and `text-fg` work and dark mode needs no extra config. See the Tailwind v4 section above and `examples/` for React, Vue, and Angular.
+
+**How to sync Figma Variables to code without Enterprise?** Export Variables JSON from Figma, run `uivars figma-import figma.json`, and commit the resulting `tokens.json`. Modes become themes, collections become token groups, and aliases stay aliases. Run `uivars figma-export` to send changes back. No Enterprise plan, no paid plugin tier, no API key.
+
+**How to check design token drift in CI?** Run `uivars doctor src` in CI. It scans for hardcoded hex colors and pixel values, components reading primitive tokens, unused and deprecated tokens, broken aliases, and WCAG AA contrast failures in every theme. It prints a 0 to 100 Token Health Score and exits non-zero below 80. Add it to your CI job and drift becomes a failing build, not a quiet leak.
+
+**How to do dark mode with CSS variables?** Use semantic tokens, not raw colors, in your components. uivars writes `:root` for light and `[data-theme="dark"]` for dark in `tokens.css`. Set `data-theme="dark"` on `<html>` and the page re-skins. Add the `theme.js` snippet in `<head>` to set the theme before first paint, so there is no flash. Per section theming works the same way with `data-brand`.
+
+**DTCG tokens to Swift and Kotlin, how does that work?** Run `uivars build` once. It writes `tokens.swift` for SwiftUI, `tokens.kt` for Jetpack Compose, and `android-tokens.xml` for Android resources, from the same `tokens.json` as the CSS and Tailwind output. One source, one command, no per-platform token file.
 
 ## License
 

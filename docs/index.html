@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en-CA" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uivars - UI design tokens for UI and UX devs</title>
+<meta name="description" content="uivars turns one tokens.json file into CSS variables, Tailwind v4 themes, TypeScript, Swift, Kotlin, and Figma Variables. DTCG design tokens for UI and UX devs, with dark mode and drift checks in CI. No config, no Figma Enterprise plan, no drift.">
+<link rel="canonical" href="https://nurrehman.github.io/uivars/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="uivars - UI design tokens for UI and UX devs">
+<meta property="og:description" content="One tokens.json file becomes CSS variables, Tailwind v4 themes, TypeScript, Swift, Kotlin, and Figma Variables. No config, no Figma Enterprise plan, no drift.">
+<meta property="og:url" content="https://nurrehman.github.io/uivars/">
+<meta property="og:site_name" content="uivars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="uivars - UI design tokens for UI and UX devs">
+<meta name="twitter:description" content="One tokens.json file becomes CSS variables, Tailwind v4 themes, TypeScript, Swift, Kotlin, and Figma Variables. No config, no Figma Enterprise plan, no drift.">
+<style>
+/* uivars. Generated from tokens.json. Do not edit by hand. */
+
+/* Theme switcher: set data-theme="dark" or data-brand="<name>" on <html> or any element. */
+
+/* Inline runtime snippet lives in theme.js. Paste it in <head> to avoid a flash. */
+
+:root {
+  --color-accent: #2563eb;
+  --color-accent-fg: #ffffff;
+  --color-bg: #ffffff;
+  --color-border: #e2e8f0;
+  --color-brand-100: #dfe9ff;
+  --color-brand-200: #bfd3fe;
+  --color-brand-300: #92b2fd;
+  --color-brand-400: #6088fa;
+  --color-brand-50: #eef4ff;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1d4ed8;
+  --color-brand-700: #1e40af;
+  --color-brand-800: #1e3a8a;
+  --color-brand-900: #172554;
+  --color-brand-950: #0a1530;
+  --color-danger: #dc2626;
+  --color-fg: #0f172a;
+  --color-fg-muted: #475569;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-400: #94a3b8;
+  --color-neutral-50: #f8fafc;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+  --color-neutral-950: #020617;
+  --color-on-danger: #ffffff;
+  --color-on-success: #ffffff;
+  --color-on-warning: #ffffff;
+  --color-success: #16a34a;
+  --color-surface: #f8fafc;
+  --color-warning: #d97706;
+  --font-family-mono: ui-monospace, SFMono-Regular, monospace;
+  --font-family-sans: Inter, system-ui, sans-serif;
+  --font-line-height-normal: 1.5;
+  --font-line-height-tight: 1.25;
+  --font-size-lg: 20px;
+  --font-size-md: 16px;
+  --font-size-sm: 14px;
+  --font-size-xl: 28px;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  --motion-duration-fast: 120ms;
+  --motion-duration-normal: 200ms;
+  --motion-duration-slow: 400ms;
+  --motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --radius-full: 9999px;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-sm: 4px;
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.12);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-lg: 24px;
+  --spacing-md: 16px;
+  --spacing-sm: 8px;
+  --spacing-xl: 32px;
+  --spacing-xs: 4px;
+}
+
+
+[data-theme="dark"] {
+  --color-accent: #6088fa;
+  --color-accent-fg: #0f172a;
+  --color-bg: #0f172a;
+  --color-border: #334155;
+  --color-brand-100: #dfe9ff;
+  --color-brand-200: #bfd3fe;
+  --color-brand-300: #92b2fd;
+  --color-brand-400: #6088fa;
+  --color-brand-50: #eef4ff;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1d4ed8;
+  --color-brand-700: #1e40af;
+  --color-brand-800: #1e3a8a;
+  --color-brand-900: #172554;
+  --color-brand-950: #0a1530;
+  --color-danger: #dc2626;
+  --color-fg: #f8fafc;
+  --color-fg-muted: #94a3b8;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-400: #94a3b8;
+  --color-neutral-50: #f8fafc;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+  --color-neutral-950: #020617;
+  --color-on-danger: #ffffff;
+  --color-on-success: #ffffff;
+  --color-on-warning: #ffffff;
+  --color-success: #16a34a;
+  --color-surface: #1e293b;
+  --color-warning: #d97706;
+  --font-family-mono: ui-monospace, SFMono-Regular, monospace;
+  --font-family-sans: Inter, system-ui, sans-serif;
+  --font-line-height-normal: 1.5;
+  --font-line-height-tight: 1.25;
+  --font-size-lg: 20px;
+  --font-size-md: 16px;
+  --font-size-sm: 14px;
+  --font-size-xl: 28px;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  --motion-duration-fast: 120ms;
+  --motion-duration-normal: 200ms;
+  --motion-duration-slow: 400ms;
+  --motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --radius-full: 9999px;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-sm: 4px;
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.12);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-lg: 24px;
+  --spacing-md: 16px;
+  --spacing-sm: 8px;
+  --spacing-xl: 32px;
+  --spacing-xs: 4px;
+}
+
+
+[data-brand="brand-teal"] {
+  --color-accent: #0f766e;
+  --color-accent-fg: #ffffff;
+  --color-bg: #ffffff;
+  --color-border: #e2e8f0;
+  --color-brand-100: #dfe9ff;
+  --color-brand-200: #bfd3fe;
+  --color-brand-300: #92b2fd;
+  --color-brand-400: #6088fa;
+  --color-brand-50: #eef4ff;
+  --color-brand-500: #0d9488;
+  --color-brand-600: #0f766e;
+  --color-brand-700: #1e40af;
+  --color-brand-800: #1e3a8a;
+  --color-brand-900: #172554;
+  --color-brand-950: #0a1530;
+  --color-danger: #dc2626;
+  --color-fg: #0f172a;
+  --color-fg-muted: #475569;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-400: #94a3b8;
+  --color-neutral-50: #f8fafc;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+  --color-neutral-950: #020617;
+  --color-on-danger: #ffffff;
+  --color-on-success: #ffffff;
+  --color-on-warning: #ffffff;
+  --color-success: #16a34a;
+  --color-surface: #f8fafc;
+  --color-warning: #d97706;
+  --font-family-mono: ui-monospace, SFMono-Regular, monospace;
+  --font-family-sans: Inter, system-ui, sans-serif;
+  --font-line-height-normal: 1.5;
+  --font-line-height-tight: 1.25;
+  --font-size-lg: 20px;
+  --font-size-md: 16px;
+  --font-size-sm: 14px;
+  --font-size-xl: 28px;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  --motion-duration-fast: 120ms;
+  --motion-duration-normal: 200ms;
+  --motion-duration-slow: 400ms;
+  --motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --radius-full: 9999px;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-sm: 4px;
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.12);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-lg: 24px;
+  --spacing-md: 16px;
+  --spacing-sm: 8px;
+  --spacing-xl: 32px;
+  --spacing-xs: 4px;
+}
+
+
+body { margin: 0; font-family: var(--font-family-sans); background: var(--color-bg); color: var(--color-fg); line-height: 1.6; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header, section, footer { margin-bottom: 40px; }
+h1 { font-size: 40px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 24px; margin: 32px 0 8px; }
+p { margin: 8px 0; }
+a { color: var(--color-accent); }
+pre { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 16px; overflow-x: auto; font-size: 14px; }
+code { font-family: var(--font-family-mono); font-size: 0.9em; }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 20px; margin: 16px 0; }
+button { background: var(--color-accent); color: var(--color-accent-fg); border: 0; border-radius: var(--radius-md); padding: 10px 16px; font-size: 15px; cursor: pointer; margin-right: 8px; }
+button.ghost { background: transparent; color: var(--color-fg); border: 1px solid var(--color-border); }
+small { color: var(--color-fg-muted); }
+</style>
+<script>
+// uivars theme runtime. 0 dependencies.
+(function () {
+  var stored = null;
+  try { stored = localStorage.getItem("uivars-theme"); } catch (e) {}
+  var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  if (window.matchMedia("(prefers-contrast: more)").matches) {
+    document.documentElement.setAttribute("data-contrast", "more");
+  }
+  document.documentElement.setAttribute("data-theme", theme);
+  window.setUivarsTheme = function (next) {
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("uivars-theme", next); } catch (e) {}
+  };
+  window.setUivarsBrand = function (brand) {
+    document.documentElement.setAttribute("data-brand", brand);
+    try { localStorage.setItem("uivars-brand", brand); } catch (e) {}
+  };
+})();
+
+</script>
+</head>
+<body>
+<main>
+<header>
+<h1>uivars</h1>
+<p><strong>UI design tokens for UI and UX devs.</strong></p>
+<p>One <code>tokens.json</code> file becomes CSS variables, Tailwind v4 themes, TypeScript, Swift, Kotlin, Android XML, and Figma Variables. No config file, no account, no Figma Enterprise plan, no drift.</p>
+<p><a href="https://github.com/NurRehman/uivars">GitHub: NurRehman/uivars</a> &middot; <a href="https://www.npmjs.com/package/uivars">npm: uivars</a></p>
+<p><small>The 0.1.0 release is staged on npm and awaiting approval. Until it is live, install from GitHub.</small></p>
+</header>
+<section>
+<h2>Try the theme flip</h2>
+<p>This page uses the real tokens from the repo. Change the theme and the whole page re-skins. Nothing on this page branches on theme. The tokens do the work.</p>
+<div class="card">
+<p><strong>A card, in any theme.</strong></p>
+<p>Background, text, and border all come from semantic tokens: <code>--color-surface</code>, <code>--color-fg</code>, and <code>--color-border</code>.</p>
+<p><button onclick="window.setUivarsTheme('light')">Light</button> <button onclick="window.setUivarsTheme('dark')">Dark</button> <button class="ghost" onclick="window.setUivarsBrand('brand-teal')">Teal brand</button> <button class="ghost" onclick="window.setUivarsBrand('')">Default brand</button></p>
+</div>
+</section>
+<section>
+<h2>Install</h2>
+<pre><code>npm install uivars</code></pre>
+<p>Requires Node 18 or newer. Zero dependencies. Runtime cost is 0KB, the output is pure CSS variables.</p>
+<h2>Quick start</h2>
+<pre><code>npx uivars init
+npx uivars build</code></pre>
+<p>Then use the tokens in CSS:</p>
+<pre><code>.card {
+  background: var(--color-surface);
+  color: var(--color-fg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+}</code></pre>
+</section>
+<section>
+<h2>The 5 features</h2>
+<h3>1. DTCG 2025.10 native, themes first class</h3>
+<p><code>tokens.json</code> follows the W3C DTCG format with <code>$value</code>, <code>$type</code>, and aliases. Light, dark, and brand themes are declared in <code>$themes</code> and carried into every output.</p>
+<h3>2. One build, every platform</h3>
+<p><code>uivars build</code> emits CSS variables, Tailwind v4 <code>@theme</code>, a Tailwind v3 preset, TypeScript, Swift, Kotlin, Android XML, a resolved JSON, and a Figma Variables file.</p>
+<h3>3. Token doctor in CI</h3>
+<p><code>uivars doctor</code> scans for hardcoded colors, primitive token use, unused and deprecated tokens, broken aliases, and WCAG AA contrast failures in every theme. It prints a 0 to 100 Token Health Score and fails CI below 80.</p>
+<h3>4. Figma sync without Figma Enterprise</h3>
+<p><code>uivars figma-import</code> reads a Figma Variables JSON export. Modes become themes, collections become token groups. <code>uivars figma-export</code> sends changes back. A free Figma account is enough.</p>
+<h3>5. Agent-safe tokens</h3>
+<p><code>uivars agent</code> writes <code>DESIGN.md</code>, <code>AGENTS.md</code>, and <code>llms.txt</code> from the same source, so AI coding agents use your closed token vocabulary instead of inventing colors.</p>
+</section>
+<section>
+<h2>Why another library</h2>
+<p>Token adoption is high and pipelines are rare. Zeroheight surveyed 147 practitioners in 2026 and found 84 percent use tokens, but only 40 percent have any automated pipeline, and only about 5 percent sync both ways. Hosted token tools have shut down, Backlight in June 2025 and Specify in November 2024. uivars keeps the source in git, in a standard format, and builds every platform from it with one command.</p>
+<p>Read the full story in the <a href="https://github.com/NurRehman/uivars#why-another-library">README</a> and the <a href="https://github.com/NurRehman/uivars/blob/main/RESEARCH.md">research notes</a>.</p>
+</section>
+<footer>
+<p><a href="https://github.com/NurRehman/uivars">GitHub</a> &middot; <a href="https://www.npmjs.com/package/uivars">npm</a> &middot; <a href="https://github.com/NurRehman/uivars/blob/main/LICENSE">MIT license</a></p>
+<p><small>uivars 0.1.0, by Nadeem Ur-Rehman. Free and open source.</small></p>
+</footer>
+</main>
+</body>
+</html>

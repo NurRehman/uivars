@@ -1,1 +1,57 @@
-{"author":"Nadeem Ur-Rehman","bin":{"tokens":"./bin/uivars.js","uivars":"./bin/uivars.js"},"description":"UI design tokens in one command. No config, no Figma Enterprise, no drift.","engines":{"node":">=18"},"exports":{".":"./src/index.js"},"files":["bin","src","tokens.json","README.md","LICENSE"],"homepage":"https://github.com/NurRehman/uivars#readme","keywords":["design-tokens","dtcg","w3c","tailwind","figma","css-variables","theming","dark-mode","ui","uivars"],"license":"MIT","main":"./src/index.js","name":"uivars","repository":{"type":"git","url":"https://github.com/NurRehman/uivars.git"},"scripts":{"build":"node bin/uivars.js build tokens.json --out dist","test":"node --test test/test.mjs"},"type":"module","version":"0.1.0"}
+{
+  "author": "Nadeem Ur-Rehman",
+  "bin": {
+    "tokens": "./bin/uivars.js",
+    "uivars": "./bin/uivars.js"
+  },
+  "description": "UI design tokens in one command. DTCG design tokens for UI and UX devs, with Tailwind v4, Figma Variables sync, dark mode, and drift checks in CI.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "tokens.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/NurRehman/uivars#readme",
+  "keywords": [
+    "design-tokens",
+    "dtcg",
+    "w3c",
+    "tailwind",
+    "figma",
+    "css-variables",
+    "theming",
+    "dark-mode",
+    "ui",
+    "uivars",
+    "ui-tokens",
+    "design-system",
+    "tailwind-v4",
+    "figma-variables",
+    "w3c-design-tokens",
+    "tokens",
+    "frontend",
+    "angular",
+    "react",
+    "vue"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "name": "uivars",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NurRehman/uivars.git"
+  },
+  "scripts": {
+    "build": "node bin/uivars.js build tokens.json --out dist",
+    "test": "node --test test/test.mjs"
+  },
+  "type": "module",
+  "version": "0.1.1"
+}

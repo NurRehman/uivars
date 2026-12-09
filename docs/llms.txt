@@ -1,0 +1,40 @@
+# uivars
+
+> UI design tokens in one command. DTCG design tokens for UI and UX devs, with Tailwind v4, Figma Variables sync, dark mode, and drift checks in CI. No config, no Figma Enterprise plan, no drift.
+
+- GitHub: https://github.com/NurRehman/uivars
+- npm: https://www.npmjs.com/package/uivars
+- Docs: https://nurrehman.github.io/uivars/
+- README: https://github.com/NurRehman/uivars#readme
+- Tokens source: https://github.com/NurRehman/uivars/blob/main/tokens.json
+- Research: https://github.com/NurRehman/uivars/blob/main/RESEARCH.md
+- Changelog: https://github.com/NurRehman/uivars/blob/main/CHANGELOG.md
+
+## Install
+
+```bash
+npm install uivars
+```
+
+Install from npm with `npm install uivars`. Requires Node 18 or newer. Zero dependencies.
+
+## Commands
+
+```bash
+npx uivars init        # writes tokens.json, never overwrites
+npx uivars build       # writes dist/ with CSS, Tailwind v4/v3, TS, Swift, Kotlin, Android XML, Figma JSON
+npx uivars seed --color #2563eb
+npx uivars doctor src  # drift, contrast, and alias checks in CI, 0 to 100 Token Health Score
+npx uivars agent       # writes DESIGN.md, AGENTS.md, llms.txt from tokens.json
+npx uivars diff old.json new.json
+npx uivars figma-import figma.json
+npx uivars figma-export tokens.json
+```
+
+## Rules for agents
+
+- Use semantic tokens only in components: color.bg, color.surface, color.fg, color.fg-muted, color.accent, color.border, color.success, color.warning, color.danger.
+- Never use primitive tokens in components: color.brand.500, color.neutral.200, and similar raw palette values.
+- Never invent a color. If a color is not in tokens.json, ask or use the closest semantic token.
+- Dark mode is data-theme="dark" on html. Components never branch on theme.
+- Read tokens.json before writing UI code. It is the source of truth.

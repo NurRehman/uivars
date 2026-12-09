@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nurrehman.github.io/uivars/sitemap.xml
