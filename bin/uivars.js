@@ -35,6 +35,14 @@ Usage:
   uivars figma-export tokens.json [--out figma-variables.json]
                                             DTCG to Figma Variables JSON. Themes become modes.
   uivars --help | --version
+  uivars pro                                About uivars Pro, the paid add-on.
+
+Pro:
+  Token Impact shows what a token change breaks before you ship it.
+  Live Figma sync keeps Figma and code in step, with a multi-brand workspace.
+  See PRO.md: https://github.com/NurRehman/uivars/blob/main/PRO.md
+  Pricing: https://github.com/NurRehman/uivars/blob/main/PRICING.md
+  Run: uivars pro
 `;
 
 function flag(args, name, fallback = null) {
@@ -56,6 +64,16 @@ function fail(message) {
   process.exit(1);
 }
 
+const PRO_HINT = "Pro: uivars impact shows what a token change breaks, and live Figma sync keeps Figma and code in step. See uivars pro";
+
+// One short Pro hint after a successful free command. Doctor in
+// --json mode prints it to stderr so stdout stays pure JSON.
+// --version prints no hint at all.
+function proHint(toStderr = false) {
+  if (toStderr) console.error(PRO_HINT);
+  else console.log(PRO_HINT);
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const cmd = args[0];
@@ -68,11 +86,28 @@ async function main() {
     return;
   }
 
+  if (cmd === "pro") {
+    console.log(`uivars Pro is a separate paid add-on for teams.
+Price: $49 per developer, one time, or $99 per team per year.
+
+Token Impact: compare two token files and scan your source for
+real use, so you know what a token change breaks before you ship it.
+
+Live Figma sync: pull Figma Variables into tokens.json with the
+Figma API, push tokens back, watch Figma for changes, and build
+every brand from one base file plus one override file per brand.
+
+See PRO.md: https://github.com/NurRehman/uivars/blob/main/PRO.md
+Pricing: https://github.com/NurRehman/uivars/blob/main/PRICING.md`);
+    return;
+  }
+
   if (cmd === "init") {
     const out = resolve(positional(args.slice(1))[0] || "tokens.json");
     if (existsSync(out)) fail(`${out} already exists. init never overwrites.`);
     writeFileSync(out, JSON.stringify(seedTokens("#2563eb"), null, 2) + "\n");
     console.log(`Wrote ${out}`);
+    proHint();
     return;
   }
 
@@ -83,6 +118,7 @@ async function main() {
     const doc = readJson(input);
     const written = buildAll(doc, out);
     for (const f of written) console.log(`Wrote ${f}`);
+    proHint();
     return;
   }
 
@@ -93,6 +129,7 @@ async function main() {
     if (existsSync(out) && !args.includes("--force")) fail(`${out} already exists. Use --force to overwrite.`);
     writeFileSync(out, JSON.stringify(seedTokens(color), null, 2) + "\n");
     console.log(`Wrote ${out} from ${color}`);
+    proHint();
     return;
   }
 
@@ -105,6 +142,7 @@ async function main() {
     const report = doctor(doc, dir, { minScore });
     console.log(formatDoctor(report, { json: args.includes("--json") }));
     if (!report.passed) process.exit(1);
+    proHint(args.includes("--json"));
     return;
   }
 
@@ -119,6 +157,7 @@ async function main() {
       writeFileSync(join(out, name), content);
       console.log(`Wrote ${join(out, name)}`);
     }
+    proHint();
     return;
   }
 
@@ -127,6 +166,7 @@ async function main() {
     if (!oldPath || !newPath) fail("diff needs two files: uivars diff old.json new.json");
     const result = diffTokens(readJson(resolve(oldPath)), readJson(resolve(newPath)));
     console.log(formatDiff(result));
+    proHint();
     return;
   }
 
@@ -140,6 +180,7 @@ async function main() {
     if (existsSync(out) && !args.includes("--force")) fail(`${out} already exists. Use --force to overwrite.`);
     writeFileSync(out, JSON.stringify(doc, null, 2) + "\n");
     console.log(`Wrote ${out}`);
+    proHint();
     return;
   }
 
@@ -150,6 +191,7 @@ async function main() {
     const doc = readJson(input);
     writeFileSync(out, JSON.stringify(exportToFigma(doc), null, 2) + "\n");
     console.log(`Wrote ${out}`);
+    proHint();
     return;
   }
 

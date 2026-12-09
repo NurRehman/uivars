@@ -167,6 +167,20 @@ The `theme.js` snippet sets the theme before first paint from `localStorage`, th
 
 Backlight shut down 1 June 2025. Specify shut down 15 November 2024. Hosted token tools can close. A git-native format cannot.
 
+## Pro
+
+Pro is a separate paid add-on for teams. $49 per developer, one
+time, or $99 per team per year.
+
+- Token Impact: compare two token files and scan your source, so
+  you know what a token change breaks before you ship it.
+- Live Figma sync: pull Figma Variables into tokens.json with
+  the Figma API, push tokens back, watch Figma for changes, and
+  build every brand from one base file plus one override per brand.
+
+See [PRO.md](PRO.md) and [PRICING.md](PRICING.md), or run
+`uivars pro`. The free features above stay free and MIT.
+
 ## Supported stacks
 
 - Plain HTML and CSS: `tokens.css` plus `theme.js`. See `examples/vanilla`.

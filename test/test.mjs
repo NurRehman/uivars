@@ -11,6 +11,8 @@ import { generateAgentFiles, validateFile } from "../src/agent.js";
 import { exportToFigma, importFromFigma } from "../src/figma.js";
 import { resolveTokens } from "../src/resolve.js";
 import { seedTokens } from "../src/seed.js";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 
 const example = JSON.parse(readFileSync(new URL("../tokens.json", import.meta.url), "utf8"));
 
@@ -177,4 +179,20 @@ test("seed generates a starter doc from one hex", () => {
   assert.equal(doc.$themes.length, 2);
   const { errors } = resolveTokens(doc);
   assert.equal(errors.length, 0);
+});
+
+test("pro stub: --help has a Pro footer and pro prints price and links", () => {
+  const bin = fileURLToPath(new URL("../bin/uivars.js", import.meta.url));
+  const help = execFileSync("node", [bin, "--help"], { encoding: "utf8" });
+  assert.ok(help.includes("Token Impact"));
+  assert.ok(help.includes("Live Figma sync"));
+  assert.ok(help.includes("https://github.com/NurRehman/uivars/blob/main/PRO.md"));
+  const pro = execFileSync("node", [bin, "pro"], { encoding: "utf8" });
+  assert.ok(pro.includes("$49 per developer"));
+  assert.ok(pro.includes("$99 per team per year"));
+  assert.ok(pro.includes("https://github.com/NurRehman/uivars/blob/main/PRICING.md"));
+  const version = execFileSync("node", [bin, "--version"], { encoding: "utf8" });
+  const expected = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")).version;
+  assert.equal(version.trim(), expected);
+  assert.ok(!version.includes("Pro:"));
 });

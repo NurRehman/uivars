@@ -38,3 +38,12 @@ npx uivars figma-export tokens.json
 - Never invent a color. If a color is not in tokens.json, ask or use the closest semantic token.
 - Dark mode is data-theme="dark" on html. Components never branch on theme.
 - Read tokens.json before writing UI code. It is the source of truth.
+
+## Pro
+
+Pro is a separate paid add-on for teams: $49 per developer, one time, or $99 per team per year.
+- Token Impact: compare two token files and scan source, so you know what a token change breaks before you ship it.
+- Live Figma sync: pull Figma Variables into tokens.json with the Figma API, push tokens back, watch Figma for changes, and build every brand from one base file plus one override per brand.
+- Details: https://github.com/NurRehman/uivars/blob/main/PRO.md
+- Pricing: https://github.com/NurRehman/uivars/blob/main/PRICING.md
+- The free features above stay free and MIT.

@@ -1,3 +1,7 @@
+## 0.1.3 - 2026-12-09
+
+- Pro docs and stub only: PRICING.md and PRO.md, a short Pro section in the README, docs, and llms.txt, a `uivars pro` stub command, a Pro footer in --help, and one short Pro hint line after successful free commands. No free code changes except the pro stub and hint.
+
 ## 0.1.2 - 2026-12-09
 
 - Fix `--version` to read the version from package.json, so it no longer reports a stale 0.1.0 after a bump.
